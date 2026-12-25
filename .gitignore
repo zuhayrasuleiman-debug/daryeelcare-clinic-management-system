@@ -1,0 +1,21 @@
+# Local settings (database password etc.) — every computer makes its own from config.example.php
+includes/config.php
+
+# Written by the setup script after the database test passed (local only)
+.setup-verified
+
+# Uploaded patient lab files: private, never upload them to GitHub (keep the folder + its security rules)
+uploads/*
+!uploads/.htaccess
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
